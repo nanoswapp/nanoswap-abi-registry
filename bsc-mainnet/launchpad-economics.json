@@ -1,0 +1,39 @@
+{
+  "chainId": 56,
+  "sourceContracts": {
+    "NanoLaunchpad": "0xCC541b50B5525e0f2399679CAEAA41B44aAaf4EB",
+    "NanoBondingCurve": "source: packages/contracts/contracts/launchpad/NanoBondingCurve.sol",
+    "NanoToken": "0x3AE1c22CCf1d572b51610714F2050e2ADeab30E4"
+  },
+  "promo": {
+    "totalLaunches": 500,
+    "maxPerCreator": 2,
+    "creationInitialBuyRequired": false,
+    "creationFeeBnb": 0,
+    "curveFeeBps": 0
+  },
+  "standardLaunch": {
+    "minimumDeveloperInitialBuyUsd": 10,
+    "curveFeeBps": 25,
+    "curveFeePercent": 0.25
+  },
+  "migration": {
+    "graduationReserveTargetBnb": 24,
+    "migrationFeeUsd": 50,
+    "liquiditySplit": "equal among selected DEX adapters; remainder assigned to first selected adapter",
+    "dexSelectionMask": "1..7, NanoSwap adapter must be selected"
+  },
+  "tokenMechanics": {
+    "protocolDexTaxBps": 80,
+    "protocolDexTaxPercent": 0.8,
+    "maxTxBps": 200,
+    "maxWalletBps": 200,
+    "burnReserveBps": 100,
+    "burnReservePercent": 1
+  },
+  "notPresentInCurrentSource": {
+    "fixedCurveDexAllocation80_20": true,
+    "usdAutoSeedBand2to10": true
+  },
+  "interpretation": "The current verified source does not implement a fixed 80%/20% curve-to-DEX allocation or a USD 2-to-10 auto-seed band. It graduates when reserveWei reaches 24 BNB, deducts a USD 50 migration fee, then splits the remaining BNB and token inventory equally among selected adapters. Do not advertise the 80/20 or $2-$10 behavior as live until a deployed contract and verified source implement it."
+}
