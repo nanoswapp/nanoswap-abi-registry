@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "provider": "KyberSwap",
+  "chainId": 56,
+  "network": "bsc-mainnet",
+  "category": "on-chain-dex-adapter-config",
+  "documentationUrl": "https://docs.kyberswap.com/",
+  "apiBaseUrl": "https://aggregator-api.kyberswap.com/bsc/api/v1",
+  "apiKeyEnvironmentVariable": "KYBERSWAP_API_KEY",
+  "endpoints": {
+    "route": "/routes",
+    "build": "/route/build"
+  },
+  "deploymentBindings": {
+    "chainId": 56,
+    "nanoToken": "0x3AE1c22CCf1d572b51610714F2050e2ADeab30E4",
+    "nanoLaunchpad": "0xCC541b50B5525e0f2399679CAEAA41B44aAaf4EB",
+    "migrationController": "0xD4A54b0077b7e77e8B485d1b33D6bA272eb8Fc1B",
+    "treasury": "0x77C55F3366Ec2042a5F2971A2B0f027508E11164",
+    "nanoSwapRouter": "0xBFF6a9b960ca821f79379747eB3c8B0A12F3D386",
+    "aggregatorRouter": "0xf7158E96C487234F1D81Ad46D70D444EC9268F60",
+    "pancakeSwapRouter": "0x10ED43C718714eb63d5aA57B78B54704E256024E",
+    "biswapRouter": "0x3a6d8cA21D1CF76F653A67577FA0D27453350dD8",
+    "wbnb": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+    "usdt": "0x55d398326f99059fF775485246999027B3197955",
+    "usdc": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d"
+  },
+  "credentialsServerSideOnly": true
+}

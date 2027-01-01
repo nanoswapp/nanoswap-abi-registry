@@ -1,0 +1,391 @@
+{
+  "chainId": 56,
+  "network": "BSC Mainnet",
+  "sourceRun": {
+    "runNumber": 621,
+    "runId": 53139732353,
+    "commit": "947babd20a3a15e2ae85652cc4f8910ac4c47727"
+  },
+  "nanoSwapContracts": [
+    {
+      "name": "NanoTreasurySplitter",
+      "address": "0x77C55F3366Ec2042a5F2971A2B0f027508E11164",
+      "sourcifyV2": {
+        "verificationId": "47d6aaa8-ae36-411e-9c5d-514ed610da88",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoToken",
+      "address": "0x3AE1c22CCf1d572b51610714F2050e2ADeab30E4",
+      "sourcifyV2": {
+        "verificationId": "cdeb3b5e-56a3-4bac-b022-b6f787c0a888",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoDexFactory",
+      "address": "0x654A6999869CeF78Ab903A934FCEAC7D43f993eB",
+      "sourcifyV2": {
+        "verificationId": "ee4bbd82-c6cc-4bdf-92ea-83b56e8b122b",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoDexRouter",
+      "address": "0xBFF6a9b960ca821f79379747eB3c8B0A12F3D386",
+      "sourcifyV2": {
+        "verificationId": "fa4081b7-5cf2-424a-ac0c-36f704246f92",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "TriDexRouterAdapter(PancakeSwap)",
+      "address": "0xc575708aC5E107972eB91d8FfA3Aa415B8EfB9b5",
+      "sourcifyV2": {
+        "verificationId": "77c954a2-ffa4-4a94-8bea-0b9746f3a6d5",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "TriDexRouterAdapter(Biswap)",
+      "address": "0xb9bea90Bd5f5cADa20a20512645defa628eE4c64",
+      "sourcifyV2": {
+        "verificationId": "df9ad594-956e-48dd-910d-33aaaa0b5ec2",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "TriDexRouterAdapter(NanoSwap)",
+      "address": "0x2c9106Fb53862cadb520088C56111DEDdf768416",
+      "sourcifyV2": {
+        "verificationId": "972f444d-c82d-427b-8d83-1799bbe23079",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoCurveTokenDeployer",
+      "address": "0x90e6D8Df37C26d372Cc6e74208297023e9a4Cc87",
+      "sourcifyV2": {
+        "verificationId": "410731dc-16d2-4f04-8583-8e09ace24b40",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoLaunchpad",
+      "address": "0xCC541b50B5525e0f2399679CAEAA41B44aAaf4EB",
+      "sourcifyV2": {
+        "verificationId": "dcf8c4ac-2ef8-423d-b437-964b83b793f2",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoAggregatorRouter",
+      "address": "0xf7158E96C487234F1D81Ad46D70D444EC9268F60",
+      "sourcifyV2": {
+        "verificationId": "de663705-d5c1-45e4-9f0c-970b017dc0ae",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoMigrationController",
+      "address": "0xD4A54b0077b7e77e8B485d1b33D6bA272eb8Fc1B",
+      "sourcifyV2": {
+        "verificationId": "297b6eb2-0c45-4c22-8c12-4ed11130bd23",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoTokenLiquidityExecutor",
+      "address": "0x37064BE76577B3653EB313982860D0b6d59Dbcf6",
+      "sourcifyV2": {
+        "verificationId": "73454ab8-3122-4654-b707-c564804086ed",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoMarketReserveVault",
+      "address": "0x0dB286BcD31bbf39F63D3A5acF9770A61d352A2F",
+      "sourcifyV2": {
+        "verificationId": "7112caed-c5d4-4cd4-ba67-c196ec0e4789",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoBotRouter",
+      "address": "0x06cF1602Ca886B7527aE918AC4f1A5fF094BABE6",
+      "sourcifyV2": {
+        "verificationId": "b0ae79ff-33bc-4e12-a3d7-310d306a192f",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoCreatorSuite",
+      "address": "0xdE7430D387697eAA427EB7EFd1c3B17EF51ea4Da",
+      "sourcifyV2": {
+        "verificationId": "50dd3b79-f796-4d4e-a667-1e044ebd6867",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoLens",
+      "address": "0x1779E786BfF2D33c8e3D049E55E5Fc322E1846CF",
+      "sourcifyV2": {
+        "verificationId": "cbf1cfe6-9009-48cd-968f-d6755b6e1ea9",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoSmartOrders",
+      "address": "0xcEbc217Ff4bEF7A6aB976Ee0e8f63f0A29B91556",
+      "sourcifyV2": {
+        "verificationId": "ed3313d2-d94f-4e90-a1a9-7b283a0a2e6d",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoArenaStaking",
+      "address": "0x325Ba418f3C14388D39e7D8C706F30f0DDCCA67a",
+      "sourcifyV2": {
+        "verificationId": "616e678a-285e-40c0-9342-afd0079e162a",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoRebateAndAsiaHub",
+      "address": "0x5A49AaC8fAF69293D27a0706D37848ECc139a21e",
+      "sourcifyV2": {
+        "verificationId": "3f243110-fcbb-40e3-9515-8fae62ce45e2",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoMMVault",
+      "address": "0xaF64bffE8Bb4b69b1624246c5435EE4fD599103B",
+      "sourcifyV2": {
+        "verificationId": "37a84e5e-d14d-486d-baee-858b38973c09",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoDeFiVaultsV2",
+      "address": "0x4f6d6f6D1E4256Ed612FD1B9b205CbeF2BAECD0A",
+      "sourcifyV2": {
+        "verificationId": "9c3b6ec7-2182-4335-b7aa-d5b1a28976fb",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoSocialFiV2",
+      "address": "0x85B96246f27AA2c58Aab5499980b0A3707F88D2A",
+      "sourcifyV2": {
+        "verificationId": "3238330b-2a72-4b5e-8aed-c3b6ce989486",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoCommerceB2BV2",
+      "address": "0x96a7322F5AA9ffEa39BFE8227BEC1324C0291390",
+      "sourcifyV2": {
+        "verificationId": "07093824-57f7-47e6-81da-3077c68d0583",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoV3SingletonPool",
+      "address": "0x138Bd972Ff01f42C0aB5fd757Cbe40D1b942Cd3e",
+      "sourcifyV2": {
+        "verificationId": "a0c60839-5283-4c09-a97d-11088ab1c1f4",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoV3DerivativesAndIntents",
+      "address": "0x4A83772326bc0E8b0c0Bd70f37f62F345121AA63",
+      "sourcifyV2": {
+        "verificationId": "5ee60b4c-31dd-46c7-9078-fd5a6e4f9d3f",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoV3YieldAndSocialEngine",
+      "address": "0x24D4b992D0C37191715CebB56D5195682F505aF6",
+      "sourcifyV2": {
+        "verificationId": "2a623c71-01c0-4b0b-8d9c-0bfbf2e09d41",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    },
+    {
+      "name": "NanoV3YieldAdapter",
+      "address": "0xFd4A8471975664B5869521f260774E010738d892",
+      "sourcifyV2": {
+        "verificationId": "808dca76-86af-4133-b0bc-7dc5055f5dcd",
+        "isJobCompleted": true,
+        "match": "exact_match",
+        "creationMatch": "exact_match",
+        "runtimeMatch": "exact_match",
+        "status": "exact_match"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "name": "nanoWbnb",
+      "address": "0x738d1Dc5950bFa4602d384d7702e092D98a1afc5",
+      "classification": "nanoswap-factory",
+      "sourcifyV2Status": "not-submitted-in-run-621"
+    },
+    {
+      "name": "wbnbUsdt",
+      "address": "0xE21080F4e6BBfdB3d5806E9834b21601011B7ffB",
+      "classification": "nanoswap-factory",
+      "sourcifyV2Status": "not-submitted-in-run-621"
+    },
+    {
+      "name": "nanoUsdt",
+      "address": "0xbE369489D8b1FbDC92902904c6fbC9E648e3f3B8",
+      "classification": "nanoswap-factory",
+      "sourcifyV2Status": "not-submitted-in-run-621"
+    },
+    {
+      "name": "usdtUsdc",
+      "address": "0x8cEC97893162B66b655aF73086D64B3c41E91efD",
+      "classification": "nanoswap-factory",
+      "sourcifyV2Status": "not-submitted-in-run-621"
+    },
+    {
+      "name": "pancakeswapNanoWbnb",
+      "address": "0xf950b00FC0a782963dc47150502F637F9289d633",
+      "classification": "external-dex",
+      "sourcifyV2Status": "not-submitted-in-run-621"
+    },
+    {
+      "name": "pancakeswapNanoUsdt",
+      "address": "0xAE80B1eF5641fE0f3DA3f62390Cb1b9A083bFEE8",
+      "classification": "external-dex",
+      "sourcifyV2Status": "not-submitted-in-run-621"
+    },
+    {
+      "name": "biswapNanoWbnb",
+      "address": "0x9B76661DFC57810cA0E21411CA70BAAe5f5E3080",
+      "classification": "external-dex",
+      "sourcifyV2Status": "not-submitted-in-run-621"
+    },
+    {
+      "name": "biswapNanoUsdt",
+      "address": "0x44c0cceFd904450af3249d1F14baDEFeb7a8023b",
+      "classification": "external-dex",
+      "sourcifyV2Status": "not-submitted-in-run-621"
+    }
+  ],
+  "summary": {
+    "contractCount": 27,
+    "exactMatchCount": 27,
+    "pairCount": 8,
+    "pairSourcifySubmissions": 0
+  }
+}
