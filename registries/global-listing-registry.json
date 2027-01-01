@@ -36,14 +36,14 @@
       "slug": "ave-ai",
       "name": "Ave.ai",
       "category": "market-indexer",
-      "docs": "https://ave.ai/",
-      "apiBaseUrl": "https://api.ave.ai",
+      "docs": "https://docs.ave.ai/reference/api-reference/v2",
+      "apiBaseUrl": "https://prod.ave-api.com/v2",
       "apiKeyEnv": "AVE_API_KEY",
       "endpoints": {
-        "tokenInfo": "provider-documented-token-info-route"
+        "searchToken": "/tokens?keyword={symbol_or_contract_address}"
       },
       "credentialsServerSideOnly": true,
-      "status": "provider-route-requires-validation"
+      "status": "api-endpoint-configured; token search by symbol or contract address; API key required"
     },
     {
       "slug": "geckoterminal",

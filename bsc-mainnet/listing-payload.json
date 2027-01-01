@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "chainId": 56,
+  "network": "BNB Smart Chain",
+  "name": "NanoSwap",
+  "symbol": "NANO",
+  "decimals": 18,
+  "contractAddress": "0x3AE1c22CCf1d572b51610714F2050e2ADeab30E4",
+  "website": "https://nanoswapp.netlify.app",
+  "explorerUrl": "https://bscscan.com/token/0x3AE1c22CCf1d572b51610714F2050e2ADeab30E4",
+  "description": "NanoSwap is a BNB Smart Chain DeFi ecosystem with a native DEX, token launchpad, aggregation router, liquidity tools, staking and ecosystem vaults.",
+  "addresses": {
+    "treasury": "0x77C55F3366Ec2042a5F2971A2B0f027508E11164",
+    "nanoDexFactory": "0x654A6999869CeF78Ab903A934FCEAC7D43f993eB",
+    "nanoDexRouter": "0xBFF6a9b960ca821f79379747eB3c8B0A12F3D386",
+    "launchpad": "0xCC541b50B5525e0f2399679CAEAA41B44aAaf4EB",
+    "migrationController": "0xD4A54b0077b7e77e8B485d1b33D6bA272eb8Fc1B",
+    "aggregatorRouter": "0xf7158E96C487234F1D81Ad46D70D444EC9268F60"
+  },
+  "pairs": {
+    "nanoWbnb": "0x738d1Dc5950bFa4602d384d7702e092D98a1afc5",
+    "wbnbUsdt": "0xE21080F4e6BBfdB3d5806E9834b21601011B7ffB",
+    "nanoUsdt": "0xbE369489D8b1FbDC92902904c6fbC9E648e3f3B8",
+    "usdtUsdc": "0x8cEC97893162B66b655aF73086D64B3c41E91efD",
+    "pancakeswapNanoWbnb": "0xf950b00FC0a782963dc47150502F637F9289d633",
+    "pancakeswapNanoUsdt": "0xAE80B1eF5641fE0f3DA3f62390Cb1b9A083bFEE8",
+    "biswapNanoWbnb": "0x9B76661DFC57810cA0E21411CA70BAAe5f5E3080",
+    "biswapNanoUsdt": "0x44c0cceFd904450af3249d1F14baDEFeb7a8023b"
+  },
+  "officialLinks": {
+    "website": "https://nanoswapp.netlify.app",
+    "github": "https://github.com/nanoswapp",
+    "bscscan": "https://bscscan.com/token/0x3AE1c22CCf1d572b51610714F2050e2ADeab30E4",
+    "sourcify": "https://repo.sourcify.dev/56/0x3AE1c22CCf1d572b51610714F2050e2ADeab30E4"
+  },
+  "socialLinks": {
+    "x": "[ADD_OFFICIAL_X_URL]",
+    "telegram": "[ADD_OFFICIAL_TELEGRAM_URL]",
+    "whitepaper": "[ADD_WHITEPAPER_URL]"
+  },
+  "submissionNote": "Replace bracketed social/whitepaper placeholders with official URLs before submission. Do not invent or submit unverified channels."
+}

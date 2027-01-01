@@ -4,11 +4,11 @@
   "chainId": 56,
   "network": "bsc-mainnet",
   "category": "market-indexer",
-  "documentationUrl": "https://ave.ai/",
-  "apiBaseUrl": "https://api.ave.ai",
+  "documentationUrl": "https://docs.ave.ai/reference/api-reference/v2",
+  "apiBaseUrl": "https://prod.ave-api.com/v2",
   "apiKeyEnvironmentVariable": "AVE_API_KEY",
   "endpoints": {
-    "tokenInfo": "provider-documented-token-info-route"
+    "searchToken": "/tokens?keyword={symbol_or_contract_address}"
   },
   "deploymentBindings": {
     "chainId": 56,
